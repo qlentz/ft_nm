@@ -1,6 +1,6 @@
 # ft_nm — TODO before evaluation
 
-Requirements are in [SUBJECT.md](SUBJECT.md). No bonus for this project.
+Requirements are in [subject/subject.md](subject/subject.md). No bonus for this project.
 
 **Current state.** `make test` runs the full suite ([tests/run_tests.sh](tests/run_tests.sh)); `make test-quick` skips valgrind, fuzzing and benchmarks. On Fedora 44 with GNU `nm` 2.46.1, everything passes:
 - **compare**: 40 generated files (32/64-bit `.o`, `.so`, executables, C++, IFUNC, common symbols, every symbol-letter rule, archives, 70,000-section objects, big-endian files), libc, 40 system libraries, `libc_nonshared.a`, several files at once and error cases (missing file, directory, FIFO, `/dev/null`, symlinks, permissions, long names). stdout and exit code equal nm's in a UTF-8 locale and in `LC_ALL=C`.
@@ -46,4 +46,4 @@ Every C file and header in the repo passes `norminette` (src, `ft_nm.h`, libft, 
 - [ ] `make test-quick` shows the norm section passing (every C file and header in the repo, tests included).
 - [ ] Fresh clone → `make` → `make` (no relink) → `make re` → `make clean` → `make fclean` all succeed.
 - [ ] `make test` passes on the evaluation machine.
-- [ ] No build artifacts committed. Decide whether `SUBJECT.md`, `TODO.md` and `tests/` stay in the turned-in repo.
+- [ ] No build artifacts committed. Decide whether `subject/`, `TODO.md` and `tests/` stay in the turned-in repo.
